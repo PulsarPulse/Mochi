@@ -1,2 +1,2 @@
-# pageless-browser
-HTML browser using SCRAMJET! 
+# Mochi
+A browser that uses Scramjet!
